@@ -1,3 +1,5 @@
+##This is a function.py file.
+
 from Storage import all_accounts
 from ErrorHandling import AccountNotFoundError, DepositAmountError
 from Bank import Bank
